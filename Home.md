@@ -9,6 +9,6 @@ Pyvalidator is a data quality library built on top of [Apache Spark (PySpark)](h
 * The library also has an option to publish & save the test report/results as a HTML file which can be shared among the stakeholders (Impl. pending)
 * The library will be packaged as a wheel file and will be available for installation using pip inside any python virtual environment.
 
-# Getting Started
+# Getting started
 
 Yet to Implement
