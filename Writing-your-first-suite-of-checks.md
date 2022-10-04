@@ -16,3 +16,5 @@ The details about the available checks will be explained in the later sections. 
  ("Test Name", "Test Description", "Failed")]
 
 ```
+
+Checkout next section - [Checks](https://github.com/IamVenkatesh/pyvalidator/wiki/Checks)
