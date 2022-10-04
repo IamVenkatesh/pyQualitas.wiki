@@ -29,7 +29,6 @@ columns (for example: ["employee_id", "salary"]) and will check for duplicates i
 
 ```
 For example: single_df_checks.check_duplicates(["employee_id"])
-
 ```
 
 The check will return the status as either 'Passed' or 'Failed' (in cases where duplicates are present). The log file 
@@ -42,9 +41,7 @@ The method takes the lower limit and upper limit count and checks if the record 
 given limits. 
 
 ```
-
 For example: single_df_checks.check_duplicates(lower_limit=1, upper_limit=5)
-
 ```
 
 The check will return the status as either 'Passed' or 'Failed' (in cases where record count is not within the limits). 
