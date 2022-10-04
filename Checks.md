@@ -37,7 +37,7 @@ will have the collection of duplicate values present in that column.
 ## check_threshold_count
 
 This function helps us to check if the total record count in the table is within the defined lower & upper limits.
-The method takes the lower limit and upper limit count and checks if the record count in the dataframe is within the 
+The method takes the lower limit and upper limit values and checks if the record count in the dataframe is within the 
 given limits. 
 
 ```
