@@ -12,3 +12,5 @@ Pyvalidator is a data quality library built on top of [Apache Spark (PySpark)](h
 # Getting started
 
 Yet to Implement
+
+Checkout next section - [Writing your first suite of checks](https://github.com/IamVenkatesh/pyvalidator/wiki/Writing-your-first-suite-of-checks)
