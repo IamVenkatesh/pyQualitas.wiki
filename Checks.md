@@ -145,4 +145,6 @@ expected values in ascending order
 For Example: single_df_checks.check_rank_over_grouping(["firstname", "gender"], "salary", [["James"], ["Jen"], ["Maria"], ["Michael"], ["Robert"]])
 ```
 
-The check will return the status as either 'Passed' or 'Failed'. The logger returns the number of variations or if there are any additional elements in case of failure. 
+The check will return the status as either 'Passed' or 'Failed'. The logger returns the number of variations or if there are any additional elements in case of failure.
+
+Checkout next section: [Check Suite](https://github.com/IamVenkatesh/pyvalidator/wiki/Check-Suite)
