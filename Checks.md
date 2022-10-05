@@ -68,4 +68,5 @@ columns for grouping.
 For example: single_df_checks.check_threshold_sum(lower_limit=50000, upper_limit=30000, sum_column="salary", group_columns=["employee_id"])
 ```
 
-The check will return the status as either 'Passed' or 'Failed' ()
+The check will return the status as either 'Passed' or 'Failed' (returns the number of grouping instances where the sum was above the 
+threshold limit)
