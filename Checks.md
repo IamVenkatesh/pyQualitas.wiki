@@ -68,5 +68,53 @@ columns for grouping.
 For example: single_df_checks.check_threshold_sum(lower_limit=50000, upper_limit=30000, sum_column="salary", group_columns=["employee_id"])
 ```
 
-The check will return the status as either 'Passed' or 'Failed' (returns the number of grouping instances where the sum was above the 
-threshold limit)
+The check will return the status as either 'Passed' or 'Failed'. The logger returns the number of grouping instances where the sum was above the 
+threshold limit in case of failure.
+
+## check_nulls
+
+This function allows us to check if there are null values present in the columns of a dataframe. The method takes list of columns present in
+the dataframe as a parameter.
+
+```
+For example: single_df_checks.check_nulls(["firstname","middlename"])
+```
+
+The check will return the status as either 'Passed' or 'Failed'. The logger returns the columns with the total number of null values in case of
+failure.
+
+## check_threshold_nulls
+
+This function allows us to check if the total amount of null values present in the columns of a dataframe are within a defined limit. The method takes list of columns present in the dataframe, lower limit, upper limit as parameters.
+
+```
+For Example: single_df_checks.check_threshold_nulls(["middlename"], 0.1, 0.6)
+```
+
+Note: 0.1 represents 10% and 0.6 represents 60%. 
+
+The check will return the status as either 'Passed' or 'Failed'. The logger returns the column names that are not within the defined 
+percentage in case of failure.
+
+## check_columns
+
+This function allows us to check if the dataframe has the expected columns. The method takes list of expected columns as parameter.
+
+```
+For Example: single_df_checks.check_columns(["firstname", "middlename", "lastname", "employee_id", "gender", "salary"])
+```
+
+The check will return the status as either 'Passed' or 'Failed'. The logger returns the list of not matching columns available in the 
+dataframe in case of failure.
+
+## check_pattern
+
+This function allows us to check if a column in the dataframe is conformant with a regular expression pattern. The method takes a single
+column from the dataframe and the regular expression it has to match.
+
+```
+For Example: single_df_checks.check_pattern("salary", "^[\\d]+$")
+```
+
+The check will return the status as either 'Passed' or 'Failed'. The logger returns the list of not conformant values available in the 
+column in case of failure. 
