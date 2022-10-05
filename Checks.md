@@ -118,3 +118,31 @@ For Example: single_df_checks.check_pattern("salary", "^[\\d]+$")
 
 The check will return the status as either 'Passed' or 'Failed'. The logger returns the list of not conformant values available in the 
 column in case of failure. 
+
+## check_datatype
+
+This function allows us to check the datatype of each columns present in the dataframe. The method takes a list of tuples which defines
+the column and the datatype which is expected in the dataframe.
+
+```
+For Example: single_df_checks.check_datatype([("firstname", "string"), ("middlename", "string"),
+                                              ("lastname", "string"), ("employee_id", "int"),
+                                              ("gender", "string"), ("salary", "int")])
+```
+
+Note: The column order should be maintained while passing the value as a parameter
+
+The check will return the status as either 'Passed' or 'Failed'. The logger returns the list of not conformant column names available in the 
+dataframe in case of failure.
+
+## check_rank_over_grouping
+
+This function is used to check if the order of values in a column based on ranking logic. The method takes List of columns for group by 
+where the first column name of it will be the part of the result and used as a select column, single column for ordering and List of 
+expected values in ascending order
+
+```
+For Example: single_df_checks.check_rank_over_grouping(["firstname", "gender"], "salary", [["James"], ["Jen"], ["Maria"], ["Michael"], ["Robert"]])
+```
+
+The check will return the status as either 'Passed' or 'Failed'. The logger returns the number of variations or if there are any additional elements in case of failure. 
