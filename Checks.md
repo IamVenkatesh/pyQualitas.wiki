@@ -149,7 +149,16 @@ The check will return the status as either 'Passed' or 'Failed'. The logger retu
 
 # Dual Dataframe Checks:
 
+This feature allows us to apply certain checks on two different dataframes. The instantiation of the class can be done from your script by passing in the dataframes (that has to be validated) as a parameter.
 
+For example let's consider that you have 2 dataframes called df1 & df2. so if you are going to instantiate, it can be done as follows:
+
+```
+from src.main.checks.dualdfchecks import DualDataFrameChecks
+
+dual_df_checks = DualDataFrameChecks(df1, df2)
+
+```
 
 
 Checkout next section: [Check Suite](https://github.com/IamVenkatesh/pyvalidator/wiki/Check-Suite)
