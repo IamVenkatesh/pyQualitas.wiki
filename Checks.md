@@ -13,7 +13,7 @@ For example let's consider that you have a dataframe called df1. so if you are g
 follows:
 
 ```
-from src.checks.singledfchecks import SingleDataFrameChecks
+from src.main.checks.singledfchecks import SingleDataFrameChecks
 
 single_df_checks = SingleDataFrameChecks(df1)
 
@@ -146,5 +146,10 @@ For Example: single_df_checks.check_rank_over_grouping(["firstname", "gender"], 
 ```
 
 The check will return the status as either 'Passed' or 'Failed'. The logger returns the number of variations or if there are any additional elements in case of failure.
+
+# Dual Dataframe Checks:
+
+
+
 
 Checkout next section: [Check Suite](https://github.com/IamVenkatesh/pyvalidator/wiki/Check-Suite)
