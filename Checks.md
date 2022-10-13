@@ -160,5 +160,28 @@ dual_df_checks = DualDataFrameChecks(df1, df2)
 
 ```
 
+Now "dual_df_checks" will have access to all the methods that are available as part of the class.
 
+Let's go into detail about the methods available and how to use them.
+
+## check_columns
+
+This function allows us to check if all the columns present in df1 are available in df2.
+
+```
+For example: dual_df_checks.check_columns()
+```
+
+The check will return the status as either 'Passed' or 'Failed' (in cases where there are missing/additional columns in df1 but not in df2). The log file will have the collection of columns which are not present in df2.
+
+## check_datatype
+
+This function allows us to check if the columns & its data types present in df1 are available in df2.
+
+```
+For example: dual_df_checks.check_datatype()
+```
+The check will return the status as either 'Passed' or 'Failed' (in cases where there is mismatch in column/data types for a column in df1 & df2). The log file will have the collection of columns & data types which are either not present in df2 or having a mismatch.
+
+## check_distinct_values
 Checkout next section: [Check Suite](https://github.com/IamVenkatesh/pyvalidator/wiki/Check-Suite)
