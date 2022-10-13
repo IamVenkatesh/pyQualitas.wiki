@@ -172,7 +172,7 @@ This function allows us to check if all the columns present in df1 are available
 For example: dual_df_checks.check_columns()
 ```
 
-The check will return the status as either 'Passed' or 'Failed' (in cases where there are missing/additional columns in df1 but not in df2). The log file will have the collection of columns which are not present in df2.
+The check will return the status as either 'Passed' or 'Failed' (in cases where there are missing/additional columns in df1 but not in df2). The log file will have the collection of columns which are not present in df2 in case of failure.
 
 ## check_datatype
 
@@ -181,7 +181,28 @@ This function allows us to check if the columns & its data types present in df1 
 ```
 For example: dual_df_checks.check_datatype()
 ```
-The check will return the status as either 'Passed' or 'Failed' (in cases where there is mismatch in column/data types for a column in df1 & df2). The log file will have the collection of columns & data types which are either not present in df2 or having a mismatch.
+
+The check will return the status as either 'Passed' or 'Failed' (in cases where there is mismatch in column/data types for a column in df1 & df2). The log file will have the collection of columns & data types which are either not present in df2 or having a mismatch in case of failure.
 
 ## check_distinct_values
+
+This function allows us to check if the distinct values in a column is the same between two data frames.
+
+```
+For example: dual_df_checks.check_distinct_values("employee_id", "employee_id")
+```
+
+The check will return the status as either 'Passed' or 'Failed' (in cases where the distinct values are not matching between the two data frames). The log file will contain values missing in both df1 and df2 in case of failure.
+
+## check_count
+
+This function allows us to check if the total record counts are same between the two data frames.
+
+```
+For example: dual_df_checks.check_count()
+```
+
+
+The check will return the status as either 'Passed' or 'Failed' (in cases where the total record counts are not matching). The log file will contain the record count of both data frames in case of failure. 
+
 Checkout next section: [Check Suite](https://github.com/IamVenkatesh/pyvalidator/wiki/Check-Suite)
