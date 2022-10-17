@@ -147,6 +147,27 @@ For Example: single_df_checks.check_rank_over_grouping(["firstname", "gender"], 
 
 The check will return the status as either 'Passed' or 'Failed'. The logger returns the number of variations or if there are any additional elements in case of failure.
 
+## check_negatives
+
+This function allows us to check if there are negative values in the columns defined by the user.
+
+```
+For example: single_df_checks.check_negatives(["salary"])
+``` 
+
+The check will return the status as either 'Passed' or 'Failed'. The logger returns the columns and count of negative values in case of failure.
+
+## check_distinct_values
+
+This function allows us to check if the values available under a column are as defined by the user. 
+
+```
+For example: single_df_checks.check_distinct_values("firstname", ["James", "Michael", "Robert", "Maria", "Jen"])
+```
+
+The check will return the status as either 'Passed' or 'Failed'. The logger returns the values from the column which are not matching with
+the user defined values in case of failure.
+
 # Dual Dataframe Checks:
 
 This feature allows us to apply certain checks on two different dataframes. The instantiation of the class can be done from your script by passing in the dataframes (that has to be validated) as a parameter.
@@ -203,6 +224,6 @@ For example: dual_df_checks.check_count()
 ```
 
 
-The check will return the status as either 'Passed' or 'Failed' (in cases where the total record counts are not matching). The log file will contain the record count of both data frames in case of failure. 
+The check will return the status as either 'Passed' or 'Failed' (in cases where the total record counts are not matching). The log file will contain the record count of both data frames in case of failure.
 
 Checkout next section: [Check Suite](https://github.com/IamVenkatesh/pyvalidator/wiki/Check-Suite)
