@@ -226,4 +226,17 @@ For example: dual_df_checks.check_count()
 
 The check will return the status as either 'Passed' or 'Failed' (in cases where the total record counts are not matching). The log file will contain the record count of both data frames in case of failure.
 
+## check_compare_data
+
+This function allows us to check if the data present in the first data frame are available in the second data frame. This method takes one 
+parameter which is the list of column for which the sample data set has to be returned in case of a failure. The aim of this is to aid in 
+the analysis of the data set further and the same will be available in the logs. 
+
+```
+For example: dual_check.check_compare_data(["firstname", "lastname"])
+```
+
+The check will return the status as either 'Passed' or 'Failed'. The log file will also return the total number of mismatched records present
+in the first data frame.
+
 Checkout next section: [Check Suite](https://github.com/IamVenkatesh/pyvalidator/wiki/Check-Suite)
