@@ -1,6 +1,6 @@
 # Introduction
 
-Pyvalidator is a data quality library built on top of [Apache Spark (PySpark)](https://spark.apache.org/docs/latest/api/python/) which enables to define and validate various data quality checks on the data. The result from the checks will be converted into a HTML report which will be easier to read for QA Engineers. 
+pyQuality is a data quality library built on top of [Apache Spark (PySpark)](https://spark.apache.org/docs/latest/api/python/) which enables to define and validate various data quality checks on the data. The result from the checks will be converted into a HTML report which will be easier to read for QA Engineers. 
 
 # How does it work?
 
