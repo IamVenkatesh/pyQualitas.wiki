@@ -29,7 +29,7 @@ helper.generate_report_csv(test_results, '/home/pyquality/test_results.csv')
 This will save the CSV report in the defined folder location. Note that the function used to generate the CSV report is a static method which means that we do not have to instantiate the class to use this method. 
 
 
-# **Generating CSV Report**
+# **Generating HTML Report**
 
 The test results can be generated as HTML by utilizing a helper function. Please find below the example:
 
