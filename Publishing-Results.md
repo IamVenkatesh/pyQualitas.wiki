@@ -52,6 +52,7 @@ helper.generate_html_report(test_results, '/home/pyquality/test_results.html')
 
 ```
 
+The generated HTML report will look like below:
 
 ![image](https://user-images.githubusercontent.com/49906536/198298553-e4c8ab7d-61aa-43ba-8607-de152c9e73fb.png)
 
