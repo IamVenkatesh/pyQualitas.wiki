@@ -54,7 +54,7 @@ helper.generate_html_report(test_results, '/home/pyquality/test_results.html')
 
 The generated HTML report will look like below:
 
-![image](https://user-images.githubusercontent.com/49906536/198298553-e4c8ab7d-61aa-43ba-8607-de152c9e73fb.png)
+![image](https://user-images.githubusercontent.com/49906536/200765965-e4c89611-5f4b-4892-888a-d115b8a64bdb.png)
 
 
 This will save the HTML report in the defined folder location. Note that the function used to generate the HTML report is a static method which means that we do not have to instantiate the class to use this method. 
