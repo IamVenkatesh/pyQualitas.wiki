@@ -1,6 +1,6 @@
 # Introduction
 
-pyQuality is a data quality library built on top of [Apache Spark (PySpark)](https://spark.apache.org/docs/latest/api/python/) which enables to define and validate various data quality checks on the data. The result from the checks will be converted into a HTML report which will be easier to read for QA Engineers. 
+pyQualitas is a data quality library built on top of [Apache Spark (PySpark)](https://spark.apache.org/docs/latest/api/python/) which enables to define and validate various data quality checks on the data. The result from the checks will be converted into a HTML report which will be easier to read for QA Engineers. 
 
 # How does it work?
 
@@ -13,4 +13,4 @@ pyQuality is a data quality library built on top of [Apache Spark (PySpark)](htt
 
 Yet to Implement
 
-Checkout next section - [Writing your first suite of checks](https://github.com/IamVenkatesh/pyvalidator/wiki/Writing-your-first-suite-of-checks)
+Checkout next section - [Writing your first suite of checks](https://github.com/IamVenkatesh/pyQualitas/wiki/Writing-your-first-suite-of-checks)
