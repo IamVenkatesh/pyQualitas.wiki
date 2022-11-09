@@ -34,4 +34,4 @@ For Example: check_suite = CheckSuite(checks, retries=10, sleep_time=180)
 
 Note: The sleep time mentioned is for every individual tests. So all the tests would be submitted in a single go and in case if the test 10 (out of 30) is taking time there are chances that the subsequent tests would be completed. 
 
-
+Checkout next section: [Publish Results](https://github.com/IamVenkatesh/pyQualitas/wiki/Publishing-Results)
