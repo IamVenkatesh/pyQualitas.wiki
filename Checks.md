@@ -13,7 +13,7 @@ For example let's consider that you have a dataframe called df1. so if you are g
 follows:
 
 ```
-from src.main.checks.singledfchecks import SingleDataFrameChecks
+from src.pyqualitas.checks.singledfchecks import SingleDataFrameChecks
 
 single_df_checks = SingleDataFrameChecks(df1)
 
@@ -175,7 +175,7 @@ This feature allows us to apply certain checks on two different dataframes. The 
 For example let's consider that you have 2 dataframes called df1 & df2. so if you are going to instantiate, it can be done as follows:
 
 ```
-from src.main.checks.dualdfchecks import DualDataFrameChecks
+from src.pyqualitas.checks.dualdfchecks import DualDataFrameChecks
 
 dual_df_checks = DualDataFrameChecks(df1, df2)
 
@@ -239,4 +239,4 @@ For example: dual_check.check_compare_data(["firstname", "lastname"])
 The check will return the status as either 'Passed' or 'Failed'. The log file will also return the total number of mismatched records present
 in the first data frame.
 
-Checkout next section: [Check Suite](https://github.com/IamVenkatesh/pyvalidator/wiki/Check-Suite)
+Checkout next section: [Check Suite](https://github.com/IamVenkatesh/pyQualitas/wiki/Check-Suite)
