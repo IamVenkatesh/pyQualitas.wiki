@@ -36,6 +36,7 @@ For example: single_df_checks.check_duplicates()
 ### User Specific columns will be considered for duplicates check
 
 '''
+
 For example: single_df_checks.check_duplicates(["employee_id"])
 
 '''
