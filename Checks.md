@@ -35,11 +35,10 @@ For example: single_df_checks.check_duplicates()
 
 ### User Specific columns will be considered for duplicates check
 
-'''
-
+```
 For example: single_df_checks.check_duplicates(["employee_id"])
 
-'''
+```
 
 The check will return the status as either 'Passed' or 'Failed' (in cases where duplicates are present). The log file 
 will have the collection of duplicate values present in that column.
