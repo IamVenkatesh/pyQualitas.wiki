@@ -24,12 +24,21 @@ Let's go into detail about the methods available and how to use them.
 
 ## check_duplicates
 
-This function allows us to check if there are any duplicates in the column of a dataframe. The method takes a list of 
-columns (for example: ["employee_id", "salary"]) and will check for duplicates in each column individually. 
+This function allows us to check if there are any duplicates in all columns (by default) or specific columns of a dataframe
+
+### Default Behavior - All the columns will be considered for duplicates check
 
 ```
-For example: single_df_checks.check_duplicates(["employee_id"])
+For example: single_df_checks.check_duplicates()
+
 ```
+
+### User Specific columns will be considered for duplicates check
+
+'''
+For example: single_df_checks.check_duplicates(["employee_id"])
+
+'''
 
 The check will return the status as either 'Passed' or 'Failed' (in cases where duplicates are present). The log file 
 will have the collection of duplicate values present in that column.
