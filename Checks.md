@@ -13,7 +13,7 @@ For example let's consider that you have a dataframe called df1. so if you are g
 follows:
 
 ```
-from src.pyqualitas.checks.singledfchecks import SingleDataFrameChecks
+from pyqualitas.checks.singledfchecks import SingleDataFrameChecks
 
 single_df_checks = SingleDataFrameChecks(df1)
 
@@ -184,7 +184,7 @@ This feature allows us to apply certain checks on two different dataframes. The 
 For example let's consider that you have 2 dataframes called df1 & df2. so if you are going to instantiate, it can be done as follows:
 
 ```
-from src.pyqualitas.checks.dualdfchecks import DualDataFrameChecks
+from pyqualitas.checks.dualdfchecks import DualDataFrameChecks
 
 dual_df_checks = DualDataFrameChecks(df1, df2)
 
