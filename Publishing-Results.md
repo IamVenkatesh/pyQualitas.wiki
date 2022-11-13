@@ -56,5 +56,4 @@ The generated HTML report will look like below:
 
 ![image](https://user-images.githubusercontent.com/49906536/201528844-05aade4f-b6f2-44e3-8a09-872355832791.png)
 
-
 This will save the HTML report in the defined folder location. Note that the function used to generate the HTML report is a static method which means that we do not have to instantiate the class to use this method. 
