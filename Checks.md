@@ -50,7 +50,7 @@ The method takes the lower limit and upper limit values and checks if the record
 given limits. 
 
 ```
-For example: single_df_checks.check_duplicates(lower_limit=1, upper_limit=5)
+For example: single_df_checks.check_threshold_count(lower_limit=1, upper_limit=5)
 ```
 
 The check will return the status as either 'Passed' or 'Failed' (in cases where record count is not within the limits). 
