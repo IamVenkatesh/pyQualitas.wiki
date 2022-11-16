@@ -3,8 +3,9 @@ examples for the various functionality it offers:
 
 * Single Dataframe Checks
 * Dual Dataframe Checks
+* Arbitary Checks
 
-# Single Dataframe Checks:
+# **Single Dataframe Checks**
 
 This feature allows us to apply certain checks on a single dataframe. The instantiation of the class can be done 
 from your script by passing in the dataframe (that has to be validated) as a parameter.
@@ -177,7 +178,7 @@ For example: single_df_checks.check_distinct_values("firstname", ["James", "Mich
 The check will return the status as either 'Passed' or 'Failed'. The logger returns the values from the column which are not matching with
 the user defined values in case of failure.
 
-# Dual Dataframe Checks:
+# **Dual Dataframe Checks**
 
 This feature allows us to apply certain checks on two different dataframes. The instantiation of the class can be done from your script by passing in the dataframes (that has to be validated) as a parameter.
 
@@ -247,5 +248,7 @@ For example: dual_check.check_compare_data(["firstname", "lastname"])
 
 The check will return the status as either 'Passed' or 'Failed'. The log file will also return the total number of mismatched records present
 in the first data frame.
+
+# **Arbitary Checks**
 
 Checkout next section: [Check Suite](https://github.com/IamVenkatesh/pyQualitas/wiki/Check-Suite)
