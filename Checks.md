@@ -251,4 +251,23 @@ in the first data frame.
 
 # **Arbitary Checks**
 
+This check enable users to define their own test. The main agenda behind this test is it enable users to define their own tests but 
+ensure the results are returned in the expected format (i.e. Passed or Failed)
+
+```
+from pyqualitas.checks.arbitarychecks import ArbitaryChecks
+
+arbitary_test = ArbitaryChecks()
+
+```
+
+This check takes in the 2 parameters, check (i.e. user defined test) & expected result. The method just compares if the results returned 
+from the check is the same as expected result. There is counter implemented which indicates which instance of your arbitary check 
+has failed. Please find below an example:
+
+```
+arbitary_test.arbitary_check(employee.columns, ["firstname", "middlename", "lastname", "employee_id", "gender", "salary"])
+
+```
+
 Checkout next section: [Check Suite](https://github.com/IamVenkatesh/pyQualitas/wiki/Check-Suite)
