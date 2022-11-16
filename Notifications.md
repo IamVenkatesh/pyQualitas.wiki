@@ -10,7 +10,7 @@ This can be used to send notifications to slack channels. The following are the 
 
 * A slack bot with OAuth Token Authentication configured and added to the channel
 * The App has to be installed on the channel
-* The OAuth Token for the Bot has to be stored as a environment variable
+* The OAuth Token for the Bot has to be stored as an environment variable
 
 Once this is done, the method will read the token from the environment variable based on the environment variable 
 name passed as one of the parameter to the function. The function also supports a list of attachments to be 
