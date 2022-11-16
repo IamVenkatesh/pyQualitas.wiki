@@ -27,14 +27,14 @@ Let's go into detail about the methods available and how to use them.
 
 This function allows us to check if there are any duplicates in all columns (by default) or specific columns of a dataframe
 
-### Default Behavior - All the columns will be considered for duplicates check
+Default Behavior - All the columns will be considered for duplicates check
 
 ```
 For example: single_df_checks.check_duplicates()
 
 ```
 
-### User Specific columns will be considered for duplicates check
+User Specific columns will be considered for duplicates check
 
 ```
 For example: single_df_checks.check_duplicates(["employee_id"])
