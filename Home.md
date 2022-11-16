@@ -11,6 +11,8 @@ pyQualitas is a data quality library built on top of [Apache Spark (PySpark)](ht
 
 # Getting started
 
-Yet to Implement
+The package can be installed using the following command:
+
+pip install pyQualitas
 
 Checkout next section - [Writing your first suite of checks](https://github.com/IamVenkatesh/pyQualitas/wiki/Writing-your-first-suite-of-checks)
