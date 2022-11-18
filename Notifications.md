@@ -8,7 +8,8 @@ The helper class has the following static methods to help with the notifications
 
 This can be used to send notifications to slack channels. The following are the pre-requisites to use this method:
 
-* A slack bot with OAuth Token Authentication configured and added to the channel
+* A slack bot with OAuth Token Authentication configured and added to the channel with the following OAuth Scope:
+* 
 * The App has to be installed on the channel
 * The OAuth Token for the Bot has to be stored as an environment variable
 
