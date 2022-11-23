@@ -5,6 +5,8 @@ Test Case Name, Test Scenario Description, Test Result
 The class can be instantiated as follows:
 
 ```
+from pyqualitas.checksuite.checksuite import CheckSuite
+
 check_suite = CheckSuite(checks)
 ```
 
