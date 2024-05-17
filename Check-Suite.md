@@ -34,6 +34,6 @@ There is a retry functionality implemented in the collect result with an interva
 For Example: check_suite = CheckSuite(checks, sleep_time=60)
 ``` 
 
-Note: The sleep time mentioned is for every individual tests. So all the tests would be submitted in a single go and in case if the test 10 (out of 30) is taking time there are chances that the subsequent tests would be completed. 
+Note: All the tests would be submitted in a single go and the method will wait until all the test completes its execution.
 
 Checkout next section: [Publish Results](https://github.com/IamVenkatesh/pyQualitas/wiki/Publishing-Results)
