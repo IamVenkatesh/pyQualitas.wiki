@@ -28,10 +28,10 @@ check_suite = CheckSuite(checks)
 check_suite.collect_result()
 ```
 
-There is a retry functionality implemented in the collect result with a default retry value of 10 and an interval of 60 secs for every retry. if you anticipate that your tests will take longer to run, these values can be overridden during the class instantiation.
+There is a retry functionality implemented in the collect result with an interval of 60 secs for every retry. if you anticipate that your tests will take longer to run, these values can be overridden during the class instantiation.
 
 ```
-For Example: check_suite = CheckSuite(checks, retries=10, sleep_time=180)
+For Example: check_suite = CheckSuite(checks, sleep_time=60)
 ``` 
 
 Note: The sleep time mentioned is for every individual tests. So all the tests would be submitted in a single go and in case if the test 10 (out of 30) is taking time there are chances that the subsequent tests would be completed. 
